@@ -1,0 +1,48 @@
+name: MVP implementation task
+description: Create a scoped implementation task for the MVP backlog
+title: "[Task] "
+labels:
+  - type:feature
+body:
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - P0
+        - P1
+        - P2
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - research
+        - data
+        - api
+        - frontend
+        - devops
+        - quality
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What must be implemented or investigated?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Testable conditions that show the task is complete.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Blocking issues or external decisions.
