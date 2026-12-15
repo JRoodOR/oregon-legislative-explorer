@@ -1,0 +1,9 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "OREGON_OLIS_ODATA_BASE_URL": "https://api.oregonlegislature.gov/odata/odataservice.svc",
+    "ALLOWED_ORIGINS": "http://localhost:5173"
+  }
+}

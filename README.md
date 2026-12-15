@@ -7,6 +7,7 @@ The MVP uses React, TypeScript, Vite, Tailwind CSS, Azure Functions, and the Ore
 ## Planning documentation
 
 - [Architecture](docs/architecture.md)
+- [OData discovery record](docs/odata-discovery.md)
 - [Recommended repository structure](docs/repository-structure.md)
 - [API design](docs/api-design.md)
 - [Data model](docs/data-model.md)
@@ -42,4 +43,29 @@ Not included in the MVP:
 
 ## Repository status
 
-This repository currently contains planning materials only. Implementation starts with the tasks in [the issue-ready task breakdown](docs/task-breakdown.md).
+Implementation is in progress. The repository currently includes planning materials, a React/Tailwind frontend scaffold, and an Azure Functions TypeScript scaffold.
+
+## Local setup
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+The frontend development server is available at `http://localhost:5173`.
+
+### API
+
+Azure Functions Core Tools must be installed to run the API locally. Copy `api/local.settings.example.json` to `api/local.settings.json`, then:
+
+```bash
+cd api
+npm install
+npm run build
+npm start
+```
+
+The API is available below `/api/v1`.
